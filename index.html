@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-HK" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Smart Bus Ventilation System - Home Portal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="antialiased selection:bg-[#00f0ff]/30 selection:text-white relative">
+
+    <div id="loading-screen" class="loading-overlay">
+        <div class="loading-logo">🚌</div>
+        <div class="loading-text">SYSTEM INITIATING...</div>
+        <div class="loading-bar-container">
+            <div class="loading-bar-progress"></div>
+        </div>
+    </div>
+
+    <div class="cyber-bg">
+        <div class="cyber-grid"></div>
+        <div class="cyber-glow-spot"></div>
+        <div class="scan-line"></div>
+    </div>
+
+    <nav class="sticky-nav px-6 py-4">
+        <div class="max-w-7xl mx-auto flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-3 group">
+                <div class="w-8 h-8 rounded bg-gradient-to-tr from-[#00f0ff] to-[#00ffa3] flex items-center justify-center text-black font-black text-sm shadow-[0_0_15px_rgba(0,240,255,0.4)]">🚌</div>
+                <div>
+                    <span class="text-white font-bold block text-xs tracking-wider">AI SMART BUS</span>
+                    <span class="text-[9px] text-gray-500 block tracking-widest">// GLOBAL PORTAL</span>
+                </div>
+            </a>
+            <div class="hidden md:flex items-center gap-8 text-[11px] tracking-wider">
+                <a href="#problem" class="nav-link">01// PROBLEMS</a>
+                <a href="#architecture" class="nav-link">02// ARCHITECTURE</a>
+                <a href="#hardware" class="nav-link">03// HARDWARE</a>
+                <a href="#advantages" class="nav-link">04// ADVANTAGES</a>
+                <a href="system.html" class="text-[#00f0ff] font-bold hover:underline transition tracking-widest">05// LIVE_CONSOLE 🖥️</a>
+                <a href="about.html" class="nav-link">06// ABOUT_TEAM</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="relative py-32 px-6 text-center max-w-5xl mx-auto">
+        <div class="space-y-6">
+            <div class="inline-flex items-center gap-2 bg-[#00f0ff]/10 border border-[#00f0ff]/30 text-[#00f0ff] text-[10px] uppercase px-3 py-1 rounded-full tracking-widest">
+                <span class="status-dot active"></span> Innovation Competition Project
+            </div>
+            <h1 class="hero-title text-5xl sm:text-7xl font-black tracking-tight text-white">
+                AI Smart Bus <br><span class="text-transparent bg-clip-text bg-gradient-to-r from-[#00f0ff] to-[#00ffa3]">Ventilation System</span>
+            </h1>
+            <p class="text-xs sm:text-sm text-gray-400 max-w-2xl mx-auto leading-relaxed typing-effect">
+                基於邊緣視覺 AI 與多維環境感測矩陣的車載智能變頻新風控制系統。
+            </p>
+            <div class="pt-6 flex justify-center gap-4">
+                <a href="#problem" class="hero-btn-primary bg-gradient-to-r from-[#00f0ff] to-[#00ffa3] text-black font-bold text-xs px-6 py-3 rounded-lg shadow-[0_0_20px_rgba(0,240,255,0.2)]">開始技術審查</a>
+                <a href="system.html" class="glassmorphism text-white font-bold text-xs px-6 py-3 rounded-lg hover:bg-white/10 transition flex items-center gap-2 border border-white/10">
+                    進入數據主控台 <i class="fa-solid fa-desktop text-[10px] text-[#00f0ff]"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section id="problem" class="py-24 px-6 max-w-7xl mx-auto scroll-mt-20 border-t border-white/5">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+            <div class="lg:col-span-5 space-y-4">
+                <p class="text-xs tracking-[0.3em] text-red-400 uppercase">// CORE MOTIVATION</p>
+                <h2 class="text-2xl sm:text-3xl font-bold text-white">Traditional Limitations</h2>
+                <p class="text-xs text-gray-400 leading-relaxed">傳統巴士通風系統無法感知人數與有害氣體，長時間全功率運轉或通風不足，造成高能耗與乘車體感惡化。</p>
+            </div>
+            <div class="lg:col-span-7 glassmorphism rounded-xl p-6 border border-white/5">
+                <h3 class="text-sm font-bold text-[#00ffa3] uppercase mb-4 flex items-center gap-2">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i> AI Smart Control Flow 智能控制鏈條
+                </h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
+                    <div class="problem-card p-4 rounded-lg solution-step"><span class="text-[#00f0ff] block mb-1">01// 視覺預判人流</span><p class="text-gray-400">K230 Edge AI Camera 即時點算車廂乘客人數。</p></div>
+                    <div class="problem-card p-4 rounded-lg solution-step"><span class="text-orange-400 block mb-1">02// 環境多維採集</span><p class="text-gray-400">DHT11 / SGP30 矩陣捕捉溫濕度與 eCO₂、TVOC 濃度。</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="architecture" class="py-24 px-6 max-w-7xl mx-auto scroll-mt-20 border-t border-white/5">
+        <div class="text-center mb-12"><h2 class="text-2xl sm:text-3xl font-bold text-white">Section 3 : System Architecture</h2></div>
+        <div class="max-w-4xl mx-auto p-6 glassmorphism glow-border-cyan rounded-xl text-xs text-center space-y-2">
+            <strong class="text-[#00f0ff] block uppercase tracking-widest">多源數據融合決策閉環 // DATA FUSION FLOW</strong>
+            <p class="text-gray-400 max-w-2xl mx-auto leading-relaxed">視覺感知預判基礎人流，傳感矩陣高頻反饋微環境指標，ESP32 核心網關解算最優解，最終驅動 PWM 變頻風扇，拒絕一刀切盲目開關。</p>
+        </div>
+    </section>
+
+    <section id="hardware" class="py-24 px-6 max-w-7xl mx-auto scroll-mt-20 border-t border-white/5">
+        <div class="text-center mb-16"><h2 class="text-2xl sm:text-3xl font-bold text-white">Section 4 : Core Technologies</h2></div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="hardware-card glassmorphism p-6 rounded-xl border border-white/5">
+                <span class="badge-cyber bg-[#00f0ff]/10 text-[#00f0ff] mb-3 inline-block">GATEWAY</span>
+                <h3 class="text-white font-bold text-base">ESP32 Controller</h3>
+                <p class="text-xs text-gray-500 mt-2 leading-relaxed">負責高頻數據並行採集、WiFi協議棧調度與精密變頻 PWM 風速調控輸出。</p>
+            </div>
+            <div class="hardware-card glassmorphism p-6 rounded-xl border border-white/5">
+                <span class="badge-cyber bg-[#00ffa3]/10 text-[#00ffa3] mb-3 inline-block">EDGE AI</span>
+                <h3 class="text-white font-bold text-base">CanMV K230 Cam</h3>
+                <p class="text-xs text-gray-500 mt-2 leading-relaxed">雙核 RISC-V 邊緣算力，部署本地 YOLO 卷積神經網絡於前端進行實時乘客點算。</p>
+            </div>
+            <div class="hardware-card glassmorphism p-6 rounded-xl border border-white/5">
+                <span class="badge-cyber bg-orange-500/10 text-orange-400 mb-3 inline-block">GAS ARRAY</span>
+                <h3 class="text-white font-bold text-base">SGP30 MOX Matrix</h3>
+                <p class="text-xs text-gray-500 mt-2 leading-relaxed">金屬氧化物室內空氣質量傳感器，秒級輸出高穩定無漂移的 eCO₂ 及 TVOC 數據。</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="advantages" class="py-24 px-6 max-w-7xl mx-auto scroll-mt-20 border-t border-white/5">
+        <div class="text-center mb-16"><h2 class="text-2xl sm:text-3xl font-bold text-white">Section 6 : Project Advantages</h2></div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="advantage-grid-card p-6 rounded-xl"><h4 class="text-white font-bold text-sm">// Smart Detection</h4><p class="text-xs text-gray-400 mt-2">打破客流統計漏算延遲問題，前端神經網絡運算響應極快。</p></div>
+            <div class="advantage-grid-card p-6 rounded-xl"><h4 class="text-white font-bold text-sm">// Automatic Control</h4><p class="text-xs text-gray-400 mt-2">PWM 平滑調速，實現無感、舒適且極度節能的巴士微環境。</p></div>
+            <div class="advantage-grid-card p-6 rounded-xl"><h4 class="text-white font-bold text-sm">// Smart City Sync</h4><p class="text-xs text-gray-400 mt-2">預留物聯網數據通道，可無縫升級對接智慧城市大數據調度中心。</p></div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 max-w-7xl mx-auto border-t border-white/5 text-center space-y-6">
+        <p class="text-xs tracking-[0.4em] text-[#ff007a] uppercase">// INTERACTIVE PREVIEW</p>
+        <h2 class="text-2xl sm:text-3xl font-bold text-white">Dashboard Preview</h2>
+        <p class="text-xs text-gray-400 max-w-xl mx-auto">想親自檢視 AI 視覺追蹤、傳感器硬體限值、以及即時微氣候數據流？請點擊下方按鈕切換至子系統控制台。</p>
+        <div class="pt-4">
+            <a href="system.html" class="portal-card inline-flex items-center gap-3 bg-white/5 border border-[#00f0ff]/40 text-[#00f0ff] text-xs font-bold px-8 py-3 rounded-xl hover:bg-[#00f0ff]/10 transition shadow-[0_0_20px_rgba(0,240,255,0.1)]">
+                LAUNCH LIVE DASHBOARD (SYSTEM.HTML) <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </div>
+    </section>
+
+    <footer class="bg-black/80 border-t border-white/5 py-12 px-6 text-xs text-center md:text-left">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+            <div><h5 class="text-white font-bold">AI Smart Bus Ventilation System</h5><p class="text-gray-500 text-[11px] mt-1">Technology Innovation Competition // © 2026</p></div>
+            <div class="flex gap-4 text-gray-500 text-[10px]"><a href="index.html" class="text-white">首頁</a><span>•</span><a href="system.html">系統控制台</a><span>•</span><a href="about.html">關於團隊</a></div>
+        </div>
+    </footer>
+
+    <script>
+        window.addEventListener('load', () => {
+            setTimeout(() => {
+                document.getElementById('loading-screen').classList.add('fade-out');
+            }, 1000); // 模擬加載 1 秒後平滑消失
+        });
+    </script>
+</body>
+</html>

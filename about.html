@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Smart Bus - About Team & Vision</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="antialiased relative">
+
+    <div class="cyber-bg">
+        <div class="cyber-grid"></div>
+        <div class="cyber-glow-spot"></div>
+        <div class="scan-line"></div>
+    </div>
+
+    <nav class="sticky-nav px-6 py-4">
+        <div class="max-w-7xl mx-auto flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded bg-gradient-to-tr from-[#ff007a] to-[#00f0ff] flex items-center justify-center text-black font-black text-sm shadow-[0_0_15px_rgba(255,0,122,0.4)]">🚌</div>
+                <span class="text-white font-bold block text-xs tracking-wider">AI SMART BUS // TEAM</span>
+            </a>
+            <div class="flex items-center gap-6 text-[11px]">
+                <a href="index.html" class="nav-link">返回首頁</a>
+                <a href="system.html" class="text-[#00f0ff] font-bold hover:underline transition">核心控制台 🖥️</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="py-20 px-6 max-w-4xl mx-auto text-center space-y-12">
+        <div class="space-y-3">
+            <p class="text-xs font-mono tracking-[0.4em] text-purple-400 uppercase">// DEVELOPER BLUEPRINT</p>
+            <h1 class="text-3xl sm:text-4xl font-black text-white hero-title">About Our Team</h1>
+            <div class="w-12 h-1 bg-purple-500 mx-auto mt-2 rounded-full animate-pulse"></div>
+        </div>
+
+        <div class="p-6 glassmorphism rounded-2xl text-left space-y-4 border border-white/5">
+            <h3 class="text-white font-bold text-sm font-mono flex items-center gap-2 text-purple-400">
+                <i class="fa-solid fa-lightbulb"></i> 研發初衷 (Design Philosophy)
+            </h3>
+            <p class="text-xs text-gray-400 leading-relaxed">
+                隨著智慧城市（Smart City）技術的普及，現代公共交通工具不單止需要高效運轉，更需要兼顧綠色節能與乘客健康。本團隊針對傳統巴士車廂「盲目通風、高耗能、空氣威脅無法自知」等痛點，結合邊緣 AI 視覺運算與多維氣體環境矩陣，開發出這套全自動變頻節能通風新風解決方案，為未來公共出行提供科技賦能。
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 text-left text-xs font-mono">
+            <div class="hardware-card glassmorphism p-5 rounded-xl border border-white/5">
+                <span class="text-gray-500 block text-[10px] mb-1">TEAM MEMBER_01</span>
+                <strong class="text-white text-sm">硬體架構與嵌入式開發</strong>
+                <p class="text-gray-400 mt-2 leading-relaxed">負責 ESP32 核心網關調試、傳感器矩陣並行採集，以及精密變頻 PWM 驅動算法實現。</p>
+            </div>
+            <div class="hardware-card glassmorphism p-5 rounded-xl border border-white/5">
+                <span class="text-gray-500 block text-[10px] mb-1">TEAM MEMBER_02</span>
+                <strong class="text-white text-sm">邊緣視覺與卷積網絡部署</strong>
+                <p class="text-gray-400 mt-2 leading-relaxed">負責 CanMV K230 固件編譯、YOLO 人流點算神經網絡的模型優化、剪枝與前端邊緣端推理部署。</p>
+            </div>
+        </div>
+
+        <div class="pt-6">
+            <a href="index.html" class="portal-card inline-flex items-center gap-2 bg-purple-500/10 border border-purple-500/30 text-purple-300 font-bold text-xs px-6 py-2.5 rounded-lg hover:bg-purple-500/20 transition">
+                <i class="fa-solid fa-house text-[10px]"></i> 返回專案首頁
+            </a>
+        </div>
+    </main>
+
+</body>
+</html>

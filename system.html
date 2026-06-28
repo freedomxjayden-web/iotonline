@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="zh-HK" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Smart Bus - System Dashboard Terminal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="antialiased relative">
+
+    <div class="cyber-bg">
+        <div class="cyber-grid"></div>
+        <div class="cyber-glow-spot"></div>
+        <div class="scan-line"></div>
+    </div>
+
+    <div id="system-dashboard" class="min-h-screen p-4 sm:p-6 lg:p-8">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+            
+            <aside class="lg:col-span-3 glassmorphism rounded-2xl p-5 flex flex-col justify-between space-y-8">
+                <div class="space-y-6">
+                    <div class="border-b border-white/5 pb-4">
+                        <span class="text-[10px] text-[#00f0ff] tracking-[0.3em] block uppercase">// SUBSYSTEM NODE</span>
+                        <h2 class="text-lg font-black text-white tracking-wider mt-1">SYSTEM CONSOLE</h2>
+                        <div class="flex items-center gap-2 mt-2">
+                            <span class="status-dot active"></span>
+                            <span class="text-[9px] text-gray-500 tracking-widest">LIVE_DATA_STREAM_OK</span>
+                        </div>
+                    </div>
+
+                    <nav class="space-y-4 text-xs text-left">
+                        <div class="space-y-1">
+                            <a href="#panel-ai-camera" class="flex items-center gap-2 text-white font-bold hover:text-[#00f0ff] transition">
+                                <i class="fa-solid fa-camera text-[#00f0ff] text-[10px]"></i> ├── AI Camera
+                            </a>
+                            <ul class="pl-6 space-y-0.5 text-gray-500 text-[11px] border-l border-white/5 ml-1.5 font-mono">
+                                <li>├── Passenger Detection</li>
+                                <li>├── YOLO Network</li>
+                                <li>└── AI Workflow</li>
+                            </ul>
+                        </div>
+
+                        <div class="space-y-1">
+                            <a href="#panel-sensors" class="flex items-center gap-2 text-white font-bold hover:text-teal-400 transition">
+                                <i class="fa-solid fa-microchip text-teal-400 text-[10px]"></i> ├── Sensors Matrix
+                            </a>
+                            <ul class="pl-6 space-y-0.5 text-gray-500 text-[11px] border-l border-white/5 ml-1.5 font-mono">
+                                <li>├── DHT11 (Temp/Humid)</li>
+                                <li>├── SGP30 (eCO₂/TVOC)</li>
+                                <li>├── Temperature & Humidity</li>
+                                <li>└── eCO₂ & TVOC</li>
+                            </ul>
+                        </div>
+
+                        <div class="space-y-1">
+                            <a href="#panel-metrics" class="flex items-center gap-2 text-white font-bold hover:text-orange-400 transition">
+                                <i class="fa-solid fa-chart-simple text-orange-400 text-[10px]"></i> ├── Dashboard Metrics
+                            </a>
+                            <ul class="pl-6 space-y-0.5 text-gray-500 text-[11px] border-l border-white/5 ml-1.5 font-mono">
+                                <li>├── Passenger / Temp / Humid</li>
+                                <li>├── eCO₂ / TVOC</li>
+                                <li>├── Fan Speed %</li>
+                                <li>└── AI Status</li>
+                            </ul>
+                        </div>
+
+                        <div class="pt-2 border-t border-white/5 space-y-2">
+                            <a href="index.html#architecture" class="flex items-center gap-2 text-gray-400 hover:text-purple-400 transition">
+                                <i class="fa-solid fa-network-wired text-[10px]"></i> ├── Working Principle
+                            </a>
+                        </div>
+                    </nav>
+                </div>
+
+                <div class="border-t border-white/5 pt-4">
+                    <a href="index.html" class="portal-card w-full py-2 bg-white/5 hover:bg-red-500/10 border border-white/10 hover:border-red-500/30 rounded-lg text-center text-gray-400 hover:text-red-400 transition flex items-center justify-center gap-2 text-xs font-bold">
+                        <i class="fa-solid fa-arrow-left text-[10px]"></i> └── BACK HOME
+                    </a>
+                </div>
+            </aside>
+
+            <main class="lg:col-span-9 space-y-8">
+                
+                <div id="panel-metrics" class="telemetry-card glassmorphism rounded-2xl p-6 space-y-6">
+                    <div class="flex items-center justify-between border-b border-white/5 pb-3">
+                        <h3 class="text-sm font-bold text-white flex items-center gap-2"><span class="text-orange-400">//</span> TELEMETRY DASHBOARD OVERVIEW</h3>
+                        <span class="badge-cyber bg-orange-500/10 text-orange-400 border border-orange-500/20">LIVE DATA FEED</span>
+                    </div>
+                    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4 text-left">
+                        <div class="p-4 bg-white/[0.01] border border-white/5 rounded-xl">
+                            <span class="text-[10px] text-gray-500 block">PASSENGER</span>
+                            <span class="text-xl font-black text-white">42 <span class="text-xs text-gray-600 font-normal">PPL</span></span>
+                        </div>
+                        <div class="p-4 bg-white/[0.01] border border-white/5 rounded-xl">
+                            <span class="text-[10px] text-gray-500 block">TEMPERATURE</span>
+                            <span class="text-xl font-black text-orange-400">25.4 <span class="text-xs text-gray-600 font-normal">°C</span></span>
+                        </div>
+                        <div class="p-4 bg-white/[0.01] border border-white/5 rounded-xl">
+                            <span class="text-[10px] text-gray-500 block">HUMIDITY</span>
+                            <span class="text-xl font-black text-blue-400">58 <span class="text-xs text-gray-600 font-normal">%</span></span>
+                        </div>
+                        <div class="p-4 bg-white/[0.01] border border-white/5 rounded-xl">
+                            <span class="text-[10px] text-gray-500 block">eCO₂ CONC</span>
+                            <span class="text-xl font-black text-teal-400">465 <span class="text-xs text-gray-600 font-normal">PPM</span></span>
+                        </div>
+                        <div class="p-4 bg-white/[0.01] border border-white/5 rounded-xl">
+                            <span class="text-[10px] text-gray-500 block">TVOC DENSITY</span>
+                            <span class="text-xl font-black text-yellow-400">120 <span class="text-xs text-gray-600 font-normal">PPB</span></span>
+                        </div>
+                        <div class="p-4 bg-[#00ffa3]/5 border border-[#00ffa3]/20 rounded-xl">
+                            <span class="text-[10px] text-[#00ffa3] block">PWM FAN SPEED</span>
+                            <span class="text-xl font-black text-[#00ffa3]">80 <span class="text-xs font-normal">%</span></span>
+                        </div>
+                        <div class="p-4 bg-[#00f0ff]/5 border border-[#00f0ff]/20 rounded-xl col-span-2">
+                            <span class="text-[10px] text-[#00f0ff] block">AI STATUS INDEX</span>
+                            <span class="text-xs font-bold text-white truncate block mt-1">VENTILATION ACTIVE // HIGH OCCUPANCY MODE</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="panel-ai-camera" class="glow-border-cyan glassmorphism rounded-2xl p-6 space-y-4">
+                    <h3 class="text-sm font-bold text-white border-b border-white/5 pb-2 text-left"><span class="text-[#00f0ff]">//</span> AI CAMERA SUBSYSTEM (K230 Node)</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-12 gap-6 text-xs text-left items-center">
+                        <div class="md:col-span-5 h-44 bg-black border border-white/10 rounded-xl flex flex-col justify-between p-4 relative overflow-hidden radar-scan-effect">
+                            <div class="flex justify-between text-[9px] text-gray-500 relative z-10">
+                                <span>[ EDGE_STREAM ]</span>
+                                <span class="text-[#00f0ff] animate-pulse">FPS: 48</span>
+                            </div>
+                            <div class="text-center space-y-1 relative z-10">
+                                <span class="inline-block border border-[#00f0ff] bg-[#00f0ff]/10 text-[#00f0ff] text-[9px] px-1.5 py-0.5 font-bold rounded shadow-[0_0_8px_rgba(0,240,255,0.4)]">
+                                    Head_Track: 97.2%
+                                </span>
+                            </div>
+                            <span class="text-[9px] text-gray-600 text-right relative z-10">RISC-V KPU COMPUTE</span>
+                        </div>
+                        <div class="md:col-span-7 space-y-3">
+                            <strong class="text-white block text-sm">YOLO Front-end Inference (前端深度學習)</strong>
+                            <p class="text-gray-400 text-[11px] leading-relaxed">利用高密度神經網絡直接在車載邊緣端（Edge AI）進行實時頭部特徵矩陣計算，精準剔除傳統紅外傳感器因身體重疊、擁擠產生的漏算误差。</p>
+                            <span class="text-[10px] text-gray-500 font-mono block border-t border-white/5 pt-2">Workflow: Capture ➔ KPU Accel ➔ Normalized Box ➔ UART Stream</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="panel-sensors" class="glow-border-purple glassmorphism rounded-2xl p-6 space-y-4">
+                    <h3 class="text-sm font-bold text-white border-b border-white/5 pb-2 text-left"><span class="text-teal-400">//</span> CLIMATE & GAS SENSORS SPECS</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs text-left">
+                        <div class="p-4 bg-white/[0.01] border border-white/5 rounded-xl solution-step">
+                            <span class="text-orange-400 block font-bold mb-1">🌡 *DHT11 Array (Temperature / Humidity)</span>
+                            <p class="text-gray-400 text-[11px] leading-relaxed">高靈敏度數字溫濕度傳感器，以 1Hz 採集頻率追蹤車廂微氣候的大範圍熱力學動態，建立基本的舒適度參考系。</p>
+                        </div>
+                        <div class="p-4 bg-white/[0.01] border border-white/5 rounded-xl solution-step">
+                            <span class="text-teal-400 block font-bold mb-1">🫧 SGP30 Core (eCO₂ / TVOC Multi-Pixel)</span>
+                            <p class="text-gray-400 text-[11px] leading-relaxed">基於金屬氧化物半導體的氣體感測矩陣，內置多個化學敏感像素點，提供無漂移的隱形二氧化碳（eCO₂）積聚防護。</p>
+                        </div>
+                    </div>
+                </div>
+
+            </main>
+        </div>
+    </div>
+
+</body>
+</html>
